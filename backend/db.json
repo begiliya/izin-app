@@ -1,3 +1,24 @@
 {
-  "izinler": []
+  "izinler": [
+    {
+      "id": "1777213149928",
+      "adSoyad": "Begimai Ergeshova",
+      "izinTuru": "Yıllık İzin",
+      "baslangicTarihi": "2026-07-02",
+      "bitisTarihi": "2026-07-16",
+      "aciklama": "yıllık iznimi kullanmak istiyorum",
+      "durum": "Beklemede",
+      "olusturmaTarihi": "2026-04-26T14:19:09.928Z"
+    },
+    {
+      "id": "1777213484312",
+      "adSoyad": "Begimai Ergeshova",
+      "izinTuru": "Yıllık İzin",
+      "baslangicTarihi": "2026-07-26",
+      "bitisTarihi": "2026-08-08",
+      "aciklama": "yıllık iznimi kullanmak istiyorum",
+      "durum": "Beklemede",
+      "olusturmaTarihi": "2026-04-26T14:24:44.312Z"
+    }
+  ]
 }
